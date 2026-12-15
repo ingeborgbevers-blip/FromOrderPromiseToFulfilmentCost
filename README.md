@@ -1,6 +1,6 @@
 # From Order Promise to Fulfilment Cost
 
-![Power BI Dashboard](StraightLine_Delivered_On_Time.png)
+![Delivered on time. But at what cost?](StraightLine_Delivered_On_Time.png)
 
 ## Overview
 
