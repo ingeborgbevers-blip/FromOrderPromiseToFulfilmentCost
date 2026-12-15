@@ -1,6 +1,6 @@
 # From Order Promise to Fulfilment Cost
 
-![Delivered on time. But at what cost?](StraightLine_Delivered_On_Time.png)
+![Delivered on time. But at what cost?](StraightLine_Delivered_On_Time.jpg)
 
 ## Overview
 
